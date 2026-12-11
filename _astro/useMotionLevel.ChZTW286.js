@@ -1,0 +1,1 @@
+import{o as e}from"./rolldown-runtime.C_JxhDyB.js";import{i as t}from"./react-runtime.B25GH435.js";import{i as n,r}from"./motion-level.BTVUZsoq.js";var i=e(t(),1),a=()=>`reduced`;function o(){return(0,i.useSyncExternalStore)(n,r,a)}export{o as t};
